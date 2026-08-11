@@ -1,0 +1,48 @@
+----------------------Datatypes in TS Assignment-1 ---------------------
+
+Amazon Product
+Create an object representing a "Product"
+in that store:
+Product ID
+Product Name
+Price
+In Stock
+Category
+Seller Details
+Seller Name
+Rating
+Discount should be optional.
+
+
+Create an object called "Mobile"
+In that Store:
+-Brand
+-Model
+-Price
+Specifications
+  .RAM
+  .Storage
+  .Processor
+-Warranty should be optional.
+
+
+Create an object called "Hospital"
+In that Store
+Patient ID
+Name
+Age
+Blood Group
+Address
+City
+State
+Emergency Contact should be optional.
+
+Create an object called "Company"
+In that Store
+Company Name
+Founder
+Number of Employees
+Address
+ City
+ State
+Departments in string[]

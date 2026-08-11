@@ -1,0 +1,133 @@
+---------------------------------------WEB ELEMENT CCONTROLS-----------------------------------------
+Test Case 1 - Amazon Search Validation
+URL: https://www.amazon.in
+Steps
+1.	Launch browser. 
+2.	Navigate to Amazon. 
+3.	Wait for search box to be visible. 
+4.	Enter "iPhone 15" in search box. 
+5.	Click Search button. 
+6.	Wait for search results. 
+7.	Capture first product title. 
+8.	Validate first product title contains "iPhone". 
+9.	Capture all product titles.
+
+Test Case 2 - Wikipedia Search
+ URL : https://www.wikipedia.org
+Steps
+1.	Launch Wikipedia. 
+2.	Verify search box is visible. 
+3.	Enter "Playwright". 
+4.	Click Search. 
+5.	Wait until article loads. 
+6.	Capture article heading text. 
+7.	Validate heading equals "Playwright". 
+8.	Capture first paragraph text. 
+9.	Validate paragraph is not empty.
+
+Test Case 3 - Flipkart Search Results
+URL : https://www.flipkart.com
+Steps
+1.	Launch Flipkart. 
+2.	Close login popup. 
+3.	Search for "Laptop". 
+4.	Click Search. 
+5.	Wait for results. 
+6.	Validate all are displayed. 
+7.	Print third product name.
+
+Test Case 4 - BigBasket Category Validation
+URL
+https://www.bigbasket.com
+Steps
+1.	Open BigBasket. 
+2.	Click Shop By Category. 
+3.	Wait for categories. 
+4.	Capture all category names. 
+5.	Print category count. 
+6.	Validate at least 5 categories exist. 
+7.	Print first and last category.
+
+
+Test Case 5 - DemoQA Checkbox Validation
+URL :https://demoqa.com/checkbox
+Steps
+1.	Open page. 
+2.	Expand Home node. 
+3.	Select Desktop checkbox. 
+4.	Verify checkbox is checked. 
+5.	Uncheck checkbox. 
+6.	Verify checkbox is unchecked.
+
+Test Case 6 - DemoQA Select Menu
+URL : https://demoqa.com/select-menu
+Steps
+1.	Open page. 
+2.	Locate Old Style Select Menu. 
+3.	Select option "Blue". 
+4.	Validate selected value. 
+5.	Select option "Yellow". 
+6.	Validate selection changed.
+
+Test Case 7 - SauceDemo Login Validation
+URL
+https://www.saucedemo.com
+Steps
+1.	Launch website. 
+2.	Verify username textbox visible. 
+3.	Verify Login button enabled. 
+4.	Enter username. 
+5.	Enter password. 
+6.	Click Login. 
+7.	Wait for inventory page. 
+8.	Validate Products title displayed.
+
+Test Case 8 - Wikipedia Languages Validation
+URL
+https://www.wikipedia.org
+Steps
+1.	Launch Wikipedia. 
+2.	Capture all language names displayed. 
+3.	Print language count. 
+4.	Print first language. 
+5.	Print fifth language. 
+6.	Print last language.
+
+-------------------------------------------------------DROP DOWNS-------------------------------------------------------------
+Test Case 1: Select a Color and Validate
+URL
+https://demoqa.com/select-menu
+Steps
+1.	Launch browser. 
+2.	Navigate to URL. 
+3.	Locate Old Style Select Menu dropdown. 
+4.	Select Purple. 
+5.	Get selected value. 
+6.	Validate selected text is "Purple". 
+Expected Result
+The dropdown should display Purple after selection. 
+
+Test Case 2: Verify Dropdown Contains Expected Options
+URL
+https://demoqa.com/select-menu
+Steps
+1.	Open page. 
+2.	Locate Old Style Select Menu. 
+3.	Capture all dropdown options. 
+4.	Print all option names. 
+5.	Verify "Blue", "Purple", and "Yellow" are present.
+
+
+Task 3: Validate Search Suggestions Appear
+URL
+Myntra
+Scenario
+When the user types "nike" in the search box, suggestion items should appear.
+Steps
+1.	Open Myntra. 
+2.	Click the search box. 
+3.	Enter nike. 
+4.	Wait for suggestion dropdown. 
+5.	Capture all suggestion texts. 
+6.	Verify suggestion count is greater than 0. 
+7.	Print all suggestions. 

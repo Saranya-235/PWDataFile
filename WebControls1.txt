@@ -1,0 +1,60 @@
+Task -1
+================================================HOTSTAR===================================================
+-> Launch "https://www.hotstar.com/in/home"
+-> Click on search icon
+-> Enter "Pinaki & Happy" in the search bar
+-> wait for elements to display on UI
+->Check whether the first Movie is : "Pinaki & Happy In Flames Ki Hera-Pheri Trailer"
+-> Check whether the second Movie is : "Pinaki & Happy In The Dark Hour Trailer"
+-> Check whether the 12th element is : "Happy Feet Two"
+
+use if else blocks to validate the results
+
+
+test.only("Hotstar", async({page})=>{
+    await page.goto("https://www.hotstar.com/in/home")
+    await page.locator('[class="icon-search-line soul-icon NAV_ICON_FONT_SIZE"]').click()
+    await page.locator('[placeholder="Movies, shows and more"]').fill("Pinaki & Happy")
+    await page.locator('[class="_1zc788KtPN0EmaoSx7RUA_ ON_SURFACE_DEFAULT BODY3_MEDIUM "]').allTextContents()
+    let frst=await page.locator('[class="_1zc788KtPN0EmaoSx7RUA_ ON_SURFACE_DEFAULT BODY3_MEDIUM "]').first().textContent()
+    //Pinaki & Happy In Flames Ki Hera-Pheri Trailer
+    if(!frst.includes("Pinaki & Happy In Flames Ki Hera-Pheri Trailer")){
+        console.log("Wrong Name")
+    }
+    let secd=await page.locator('[class="_1zc788KtPN0EmaoSx7RUA_ ON_SURFACE_DEFAULT BODY3_MEDIUM "]').nth(1).textContent()
+    // Pinaki & Happy In The Dark Hour Trailer
+    if(!secd.includes("Pinaki & Happy In The Dark Hour Trailer")){
+        console.log("Wrong Name")
+    }
+   let third= await page.locator('[class="_1zc788KtPN0EmaoSx7RUA_ ON_SURFACE_DEFAULT BODY3_MEDIUM "]').nth(11).textContent()
+    // Happy Feet Two - 12th
+    if(!third.includes("Happy Feet Two")){
+        console.log("Wrong Name");
+        
+    }
+    
+})
+
+===================================================Dribble APP ============================================
+-> Launch: https://dribbble.com/search/news-web-app
+-> On UI check whether Get 20% off your first payment for design and development services on Dribbble.  Use code WELCOME20 is presented or not
+-> In search Bar search : "Animations"
+-> Click on Search icon beside the Search field
+-> Click on text "FANCY"  using getByText() 
+-> Validate the Page title is changed to "FANCY | Dribbble" or not
+->Click on Get in Touch Button using getByTitle()
+-> take screenshot of Login PopUp only 
+-> save as : " Dribble_Login.png"
+
+
+=============================================POTTERY APP=========================================================
+->Launch : https://kilnfire.com/blog/guide-to-pottery-software-apps
+-> Click on  Pricing using : getByRole() 
+-> Print price in Your Plan Estimate :  Check whether it is equal to $29 or not
+-> Check on : private Events
+-> Check on Piece Pickups : 
+-> Print price in Your Plan Estimate :  Check whether it is equal to $69 or not
+-> Select Large Studio in Studio size :
+Print price in Your Plan Estimate :  Check whether it is equal to $259 or not
+
+====================================https://ceramic.school/notes//// for popoup

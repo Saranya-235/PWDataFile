@@ -1,0 +1,183 @@
+Union Types – Practice Questions (10)
+
+Question 1
+Declare a variable named employeeId that can store either a number or a string. Assign both values one after another.
+
+Question 2
+Declare a variable price that can store either a number or a string. Assign:
+-> 999
+-> "$999"
+ -> true (observe the error)
+
+Question 3
+Create an object named student with the following properties:
+id → number or string
+name → string
+course → string
+
+
+Question 4
+Create an array named marks that can store both numbers and strings.
+Example:
+[95, 88, "Absent", 76]
+
+Question 5
+Declare a variable result that can store either:
+boolean
+string
+Assign:
+true
+"Pass"
+
+Question 6
+Write a function displayId() that accepts an employee ID, which can be either a number or a string, and prints it.
+
+Question 7
+
+Create a variable data that can store:
+
+number
+string
+boolean
+
+Assign each value one by one.
+
+Question 8
+
+Write a function calculateDiscount() that accepts either:
+
+a number
+or a string
+
+Print the received value.
+
+Question 9
+
+Create an object product where:
+
+id → number or string
+price → number
+name → string
+
+Initialize the object.
+
+Question 10
+
+Create a variable userInput that accepts:
+
+string
+number
+null
+
+Assign all three values one after another.
+
+Literal Types – Practice Questions (10)
+Question 1
+Create a variable role that allows only:
+"Admin"
+"User"
+Assign valid and invalid values. and check the error
+
+Question 2
+Create a variable status that allows only:
+"Pending"
+"Completed"
+"Cancelled"
+Question 3
+
+Create a variable trafficSignal that allows only:
+"Red"
+"Yellow"
+"Green"
+
+
+Question 4
+Create a variable browser that allows only:
+"chromium"
+"firefox"
+"webkit"
+
+Question 5
+Create a variable paymentMethod that allows only:
+"Cash"
+"UPI"
+"Card"
+
+
+Question 6
+Create a variable rating that allows only:
+1
+2
+3
+4
+5
+
+Assign 6 and observe the error.
+Question 6
+
+Write a function login() that accepts only:
+
+"admin"
+"user"
+
+Call the function with both valid and invalid values.
+
+Question 7
+
+Create a variable paymentMethod that allows only:
+
+"Cash"
+"UPI"
+"Card"
+Question 8
+
+Create a variable httpStatus that allows only:
+
+200
+400
+404
+500
+
+Assign 201 and observe the error.
+
+Question 9
+
+Create a variable theme that allows only:
+
+"Light"
+"Dark"
+Question 10
+
+Create an object employee with:
+
+role → "Developer" or "Tester"
+shift → "Morning" or "Night"
+
+Initialize the object with valid values.
+
+Bonus Challenge (Combining Union & Literal Types)
+Challenge 1
+
+Create a variable response that can store:
+
+"Success"
+"Failure"
+200
+500
+Challenge 2
+
+Write a function bookTicket() that accepts only:
+
+"Bus"
+"Train"
+"Flight"
+
+Print the selected mode of transport.
+
+Challenge 3
+
+Create an object order with:
+
+id → number or string
+status → "Pending" or "Delivered"
+payment → "Cash" or "UPI"
